@@ -1,0 +1,103 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  color: #333;
+}
+
+#app {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+h1, h2, h3 {
+  text-align: center;
+  color: #667eea;
+}
+
+.leaderboard-list, .final-leaderboard {
+  margin: 20px 0;
+}
+
+.player-score-item, .final-player-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin: 10px 0;
+  background: #f8f9fa;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.player-score-item:hover, .final-player-item:hover {
+  transform: translateX(5px);
+  background: #e9ecef;
+}
+
+.position, .final-position {
+  font-weight: bold;
+  font-size: 1.2em;
+  min-width: 60px;
+}
+
+.player-name, .final-player-name {
+  flex: 1;
+  font-size: 1.1em;
+}
+
+.player-score, .final-player-score {
+  font-weight: bold;
+  font-size: 1.2em;
+  color: #28a745;
+  min-width: 80px;
+  text-align: right;
+}
+
+.negative-score {
+  color: #dc3545 !important;
+}
+
+.winner-announcement {
+  color: #ffc107;
+  font-size: 1.5em;
+  margin: 20px 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+  color: white;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #667eea;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button:hover {
+  background: #764ba2;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:active {
+  transform: translateY(0);
+}
